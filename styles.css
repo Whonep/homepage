@@ -257,3 +257,160 @@ body {
 .additional-info__languages-item {
   color: var(--secondary-text-color);
 }
+
+body {
+  background: #ffffff;
+  color: #111111;
+  font-size: 15px;
+  line-height: 1.2;
+}
+
+.resume {
+  width: 100%;
+  max-width: 794px;
+  margin: 0 auto;
+  padding: 68px 56px 56px;
+  border: 0;
+  box-shadow: none;
+}
+
+.container {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.resume__block {
+  margin-bottom: 27px;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.contact-info__header {
+  margin: 0;
+  color: #000000;
+  font-size: 29px;
+  line-height: 1.1;
+  letter-spacing: 0.2px;
+  text-decoration: none;
+}
+
+.contact-info__sub-header {
+  margin: 4px 0 3px;
+  color: #444444;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.contact_info_container {
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0 6px;
+  color: #111111;
+  font-size: 14px;
+  font-style: normal;
+  line-height: 1.25;
+}
+
+.contact_info_container .contact-info__item {
+  display: inline;
+  margin: 0;
+  color: #0657cc;
+  text-decoration: underline;
+}
+
+.cv-section__title {
+  margin: 0 0 5px;
+  color: #050505;
+  font-size: 18px;
+  line-height: 1.1;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.cv-section p {
+  margin: 0;
+}
+
+.intro_text,
+.skills__text {
+  color: #111111;
+  text-align: left;
+}
+
+.cv-list {
+  margin: 0;
+  padding-left: 34px;
+  color: #111111;
+}
+
+.cv-list li {
+  margin: 1px 0;
+  padding-left: 5px;
+}
+
+.cv-list strong {
+  color: #050505;
+}
+
+.experience__position,
+.project__title,
+.education__degree {
+  margin: 0;
+  color: #050505;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.experience__meta {
+  margin: 2px 0 5px;
+  color: #555555;
+  font-style: italic;
+}
+
+.project {
+  margin-bottom: 6px;
+}
+
+.education__item {
+  margin-bottom: 5px;
+}
+
+@media screen and (max-width: 700px) {
+  .resume {
+    padding: 30px 20px;
+  }
+
+  .contact-info__header {
+    font-size: 25px;
+  }
+
+  .contact_info_container {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .contact-separator {
+    display: none;
+  }
+
+  .cv-list {
+    padding-left: 24px;
+  }
+}
+
+@media print {
+  .resume {
+    max-width: none;
+    margin: 0;
+    padding: 15mm;
+  }
+
+  .project--page-break {
+    break-before: page;
+  }
+}
