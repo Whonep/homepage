@@ -98,12 +98,6 @@ a {
   text-align: center;
 }
 
-/*
- * The first selector supports the current HTML.
- * It can be removed after renaming the HTML class to
- * contact-info__container.
- */
-
 .contact_info_container,
 .contact-info__container {
   display: flex;
@@ -114,6 +108,7 @@ a {
   gap: 14px;
   font-size: 14px;
   font-style: normal;
+  color: var(--secondary-text-color);
 }
 
 .contact_info_container > *,
@@ -145,6 +140,16 @@ a {
 }
 
 /* Sections */
+.cv-section {
+  color: var(--secondary-text-color);
+}
+
+.cv-section__title,
+.experience__position,
+.project__title,
+.education__degree {
+  color: var(--primary-text-color);
+}
 
 .cv-section__title {
   margin-bottom: 10px;
@@ -153,11 +158,6 @@ a {
   text-align: left;
   overflow-wrap: anywhere;
 }
-
-/*
- * The first selector supports the current HTML.
- * It can be removed after renaming the HTML class to intro__text.
- */
 
 .intro_text,
 .intro__text {
@@ -360,8 +360,6 @@ a {
     text-decoration: none;
   }
 }
-
-/* Accessibility */
 
 @media (prefers-reduced-motion: reduce) {
   html {
