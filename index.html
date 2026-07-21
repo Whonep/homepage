@@ -350,5 +350,77 @@
         </p>
       </section>
     </main>
+    <div id="cat-popup" class="cat-popup" hidden>
+  <img src="./assets/images:my-cat.JPG" alt="Flora">
+  <p class="cat-caption">Meet my cat Flora, you've found her!</p>
+  <button type="button" aria-label="Close">×</button>
+</div>
+<style>
+  .cat-popup {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: grid;
+    place-content: center;
+    background: rgb(0 0 0 / 75%);
+  }
+  .cat-caption {
+  margin: 12px 0 0;
+  color: white;
+  font-size: 1.25rem;
+  text-align: center;
+}
+
+  .cat-popup[hidden] {
+    display: none;
+  }
+
+  .cat-popup img {
+    max-width: min(90vw, 600px);
+    max-height: 80vh;
+    border-radius: 16px;
+  }
+
+  .cat-popup button {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    border: 0;
+    color: white;
+    background: transparent;
+    font-size: 3rem;
+    cursor: pointer;
+  }
+</style>
+    <script>
+  const sequence = [
+    "ArrowUp", "ArrowUp", "ArrowDown", "ArrowDown",
+    "ArrowLeft", "ArrowRight", "ArrowLeft", "ArrowRight",
+    "b", "a"
+  ];
+
+  let position = 0;
+
+  document.addEventListener("keydown", (event) => {
+    const key = event.key.length === 1
+      ? event.key.toLowerCase()
+      : event.key;
+
+    position = key === sequence[position]
+      ? position + 1
+      : key === sequence[0] ? 1 : 0;
+
+    if (position === sequence.length) {
+      position = 0;
+      document.getElementById("cat-popup").hidden = false;
+      // Replace this with your animation, redirect, modal, etc.
+    }
+    const popup = document.getElementById("cat-popup");
+
+popup.addEventListener("click", () => {
+  popup.hidden = true;
+});
+  });
+</script>
   </body>
 </html>
